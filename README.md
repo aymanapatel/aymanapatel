@@ -41,6 +41,15 @@ These days I build developer tools, and I write and make videos about how system
 
 My AI research agent also won **Most Secure Build** at {Tech: Europe}, and I placed **3rd** at Encode.
 
+## Read
+
+- [Dr Postgreslove](https://patelofthought.com/posts/dr-postgreslove): how I stopped worrying and learned to love Postgres
+- [End to End RAG with Postgres](https://patelofthought.com/posts/end-to-end-rag-with-postgres): building RAG pipelines with Timescale's pgai
+- [eBPF: Unleash the Linux kernel](https://patelofthought.com/posts/ebpf-unleash-the-linux-kernel): observability, tracing, networking and security
+- [Microfrontends](https://patelofthought.com/posts/microfrontends-decoupling-frontends): decoupling frontends, and doing it right
+
+[All posts](https://patelofthought.com/blog) · [Shorter notes and links](https://patelofthought.com/feed)
+
 ## Watch
 
 Video explainers on my channel, [Feed for Thought](https://www.youtube.com/@software.engineer.musings).
@@ -58,15 +67,6 @@ Video explainers on my channel, [Feed for Thought](https://www.youtube.com/@soft
     </td>
   </tr>
 </table>
-
-## Read
-
-- [Dr Postgreslove](https://patelofthought.com/posts/dr-postgreslove): how I stopped worrying and learned to love Postgres
-- [End to End RAG with Postgres](https://patelofthought.com/posts/end-to-end-rag-with-postgres): building RAG pipelines with Timescale's pgai
-- [eBPF: Unleash the Linux kernel](https://patelofthought.com/posts/ebpf-unleash-the-linux-kernel): observability, tracing, networking and security
-- [Microfrontends](https://patelofthought.com/posts/microfrontends-decoupling-frontends): decoupling frontends, and doing it right
-
-[All posts](https://patelofthought.com/blog) · [Shorter notes and links](https://patelofthought.com/feed)
 
 ## What I work with
 
