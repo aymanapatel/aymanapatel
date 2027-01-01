@@ -78,6 +78,22 @@ Video explainers on my channel, [Feed for Thought](https://www.youtube.com/@soft
 | **Cloud** | AWS, Docker, Kubernetes, Terraform |
 | **AI** | LLM APIs, LangChain, LlamaIndex, PyTorch |
 
+## On GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aymanapatel&amp;hide_border=true&amp;border_radius=12&amp;background=0a1628&amp;ring=83aaff&amp;fire=ff8a4c&amp;currStreakNum=e3ecff&amp;sideNums=e3ecff&amp;currStreakLabel=ff8a4c&amp;sideLabels=e3ecff&amp;dates=93a8c9&amp;stroke=1f3558" />
+    <img src="https://streak-stats.demolab.com?user=aymanapatel&amp;hide_border=true&amp;border_radius=12&amp;background=eef3fb&amp;ring=2455ad&amp;fire=d9480f&amp;currStreakNum=142c4e&amp;sideNums=142c4e&amp;currStreakLabel=d9480f&amp;sideLabels=142c4e&amp;dates=405b7e&amp;stroke=c9d8ee" alt="Total contributions, current streak and longest streak on GitHub" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=aymanapatel&amp;hide_border=true&amp;radius=12&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=0a1628&amp;color=e3ecff&amp;title_color=e3ecff&amp;line=83aaff&amp;point=ff8a4c&amp;area_color=83aaff" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aymanapatel&amp;hide_border=true&amp;radius=12&amp;area=true&amp;custom_title=Last%2031%20days&amp;bg_color=eef3fb&amp;color=142c4e&amp;title_color=142c4e&amp;line=2455ad&amp;point=d9480f&amp;area_color=2455ad" alt="Graph of GitHub contributions over the last 31 days" />
+  </picture>
+</p>
+
 ---
 
 Want to talk about a role, or just systems? Email [ayman.patel97@gmail.com](mailto:ayman.patel97@gmail.com).
