@@ -1,62 +1,83 @@
-<h1 align="center">Ayman Patel</h1>
+<a href="https://patelofthought.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img src="assets/banner-light.png" width="100%" alt="Patel of Thought. Ayman Patel, full-stack and AI engineer in London." />
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ex--Mastercard-India%20%F0%9F%87%AE%F0%9F%87%B3-111111?style=flat-square&logo=mastercard&logoColor=white" alt="Ex Mastercard India" />
-  <img src="https://img.shields.io/badge/Queen%20Mary%20University%20of%20London-UK%20%F0%9F%87%AC%F0%9F%87%A7-111111?style=flat-square&logoColor=white" alt="QMUL UK" />
+  <a href="https://patelofthought.com"><img src="https://img.shields.io/badge/patelofthought.com-d9480f?style=for-the-badge" alt="Website: patelofthought.com" /></a>
+  <a href="https://www.youtube.com/@software.engineer.musings"><img src="https://img.shields.io/badge/YouTube-cc0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/aymanapatel/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.x.com/ayman_alderson"><img src="https://img.shields.io/badge/X-142c4e?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/aymanapatel">
-    <img src="https://img.shields.io/badge/GitHub-aymanapatel-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/aymanapatel">
-    <img src="https://img.shields.io/badge/LinkedIn-Ayman%20Patel-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/aymanapatel">
-    <img src="https://img.shields.io/badge/X-@aymanapatel-000000?style=for-the-badge&logo=x" alt="X" />
-  </a>
-</p>
+Hi, I'm Ayman. I spent six years at Mastercard, going from Software Engineer I to Senior and owning work from design through to production support. Then I moved to London for an MSc in Advanced Computer Science at Queen Mary, and completed the Nebius Academy AI engineering fellowship.
+
+These days I build developer tools, and I write and make videos about how systems work underneath.
+
+**I'm open to senior full-stack and AI engineering roles in London, and available now.** [See my work](https://patelofthought.com/me) or [read my CV](https://patelofthought.com/ayman-cv.pdf).
+
+## Things I've built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aymanapatel/feedforthought"><img src="assets/feedforthought.jpg" alt="Feedforthought, a developer news reader" /></a>
+      <h3><a href="https://github.com/aymanapatel/feedforthought">Feedforthought</a></h3>
+      <p>A developer news reader that pulls in 300+ engineering feeds, with release tracking, security advisories and a built-in MCP server.</p>
+      <p><code>TypeScript</code> <code>Cloudflare Workers</code> <code>D1</code></p>
+      <p><a href="https://www.feedforthought.tech/">Try it live</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/patel-of-thought/burndown-bar"><img src="assets/burndownbar.png" alt="BurndownBar, a macOS menu-bar app" /></a>
+      <h3><a href="https://github.com/patel-of-thought/burndown-bar">BurndownBar</a></h3>
+      <p>A native macOS menu-bar app that tracks AI coding subscriptions, token usage and spend, so you don't burn through your tokens.</p>
+      <p><code>SwiftUI</code> <code>AppKit</code> <code>macOS</code></p>
+      <p><a href="https://patel-of-thought.github.io/burndown-bar/">Get the app</a></p>
+    </td>
+  </tr>
+</table>
+
+My AI research agent also won **Most Secure Build** at {Tech: Europe}, and I placed **3rd** at Encode.
+
+## Watch
+
+Video explainers on my channel, [Feed for Thought](https://www.youtube.com/@software.engineer.musings).
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=OsBDsu9NVJI"><img src="https://i.ytimg.com/vi/OsBDsu9NVJI/mqdefault.jpg" width="100%" alt="" /><br />The Evolution of Programming Languages</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=HTGbvxCvf1A"><img src="https://i.ytimg.com/vi/HTGbvxCvf1A/mqdefault.jpg" width="100%" alt="" /><br />How Vector Databases Actually Work</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=ZNAYGuAcoLg"><img src="https://i.ytimg.com/vi/ZNAYGuAcoLg/mqdefault.jpg" width="100%" alt="" /><br />AI Evals: A Beginner's Guide to Testing LLMs</a>
+    </td>
+  </tr>
+</table>
+
+## Read
+
+- [Dr Postgreslove](https://patelofthought.com/posts/dr-postgreslove): how I stopped worrying and learned to love Postgres
+- [End to End RAG with Postgres](https://patelofthought.com/posts/end-to-end-rag-with-postgres): building RAG pipelines with Timescale's pgai
+- [eBPF: Unleash the Linux kernel](https://patelofthought.com/posts/ebpf-unleash-the-linux-kernel): observability, tracing, networking and security
+- [Microfrontends](https://patelofthought.com/posts/microfrontends-decoupling-frontends): decoupling frontends, and doing it right
+
+[All posts](https://patelofthought.com/blog) · [Shorter notes and links](https://patelofthought.com/feed)
+
+## What I work with
+
+| | |
+|---|---|
+| **Backend** | Java, Spring Boot, Python, FastAPI, Go |
+| **Frontend** | React, TypeScript, Next.js, micro frontends |
+| **Data and events** | PostgreSQL, Redis, MongoDB, Kafka |
+| **Cloud** | AWS, Docker, Kubernetes, Terraform |
+| **AI** | LLM APIs, LangChain, LlamaIndex, PyTorch |
 
 ---
 
-### About me
-
-- Currently pursuing a **Master's in Computer Science at Queen Mary University of London (UK 🇬🇧)**.
-- Also pursuing a AI Fellowship at **Nebius Academy(UK 🇬🇧)**.
-- **Ex-Mastercard Full Stack Engineer (India 🇮🇳)**.
-- Building practical software across **JavaScript, TypeScript, Java, and Python** with a growing focus on AI systems.
-- Avid blogger and reader @ [Ayman Tech Musings](https://aymanace2049.hashnode.dev/)
-- Interested in **AI engineering, frontend microfrontends, scalable backend systems, database and scalable backend system**.
-
----
-
-### GitHub snapshot
-
-- **55** public repositories
-- **39** followers
-- **23** total stars across public repos
-- Shipping on GitHub since **2015**
-
-![Ayman's GitHub stats](https://github-readme-stats.vercel.app/api?username=aymanapatel&show_icons=true&theme=radical)
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aymanapatel&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Ayman's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aymanapatel&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aymanapatel&hide_border=true&theme=transparent" alt="GitHub Streak" />
-</p>
-
----
-
-### Featured projects
-
-- [`golang-microservices`](https://github.com/aymanapatel/golang-microservices) - Go service and microservices experiments.
-- [`qmul-group-project`](https://github.com/aymanapatel/qmul-group-project) - Haskell project from QMUL coursework.
-- [`nebius-project`](https://github.com/aymanapatel/nebius-project) - AI/LLM-focused project work.
-
-
----
-
-<p align="center"><i>Always open to collaborating on thoughtful engineering and AI projects.</i></p>
+Want to talk about a role, or just systems? Email [ayman.patel97@gmail.com](mailto:ayman.patel97@gmail.com).
